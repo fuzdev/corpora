@@ -1,0 +1,31 @@
+<svg
+	xmlns="http://www.w3.org/2000/svg"
+	viewBox="0 0 100 100"
+	fill="#84522a"
+	aria-label="books on a shelf, the first one leaning on its neighbor"
+>
+	<path
+		transform="translate(100 0) scale(-1 1)"
+		d="M6,90 H94 A2,2 0 0 1 96,92 V95 A2,2 0 0 1 94,97 H6 A2,2 0 0 1 4,95 V92 A2,2 0 0 1 6,90 Z"
+	/>
+	<path
+		transform="translate(100 0) scale(-1 1)"
+		fill-rule="evenodd"
+		d="M8,22 H25 A2,2 0 0 1 27,24 V86 A2,2 0 0 1 25,88 H8 A2,2 0 0 1 6,86 V24 A2,2 0 0 1 8,22 Z M9.5,29 V32 H23.5 V29 Z M9.5,78 V81 H23.5 V78 Z"
+	/>
+	<path
+		transform="translate(100 0) scale(-1 1)"
+		fill-rule="evenodd"
+		d="M32,12 H40 A2,2 0 0 1 42,14 V86 A2,2 0 0 1 40,88 H32 A2,2 0 0 1 30,86 V14 A2,2 0 0 1 32,12 Z M33.5,19 V22 H38.5 V19 Z M33.5,78 V81 H38.5 V78 Z"
+	/>
+	<path
+		transform="translate(100 0) scale(-1 1)"
+		fill-rule="evenodd"
+		d="M49,40 H62 A2,2 0 0 1 64,42 V86 A2,2 0 0 1 62,88 H49 A2,2 0 0 1 47,86 V42 A2,2 0 0 1 49,40 Z M50.5,47 V50 H60.5 V47 Z M50.5,78 V81 H60.5 V78 Z"
+	/>
+	<path
+		transform="translate(100 0) scale(-1 1) rotate(-22 83.39 88)"
+		fill-rule="evenodd"
+		d="M85.39,30 H94.39 A2,2 0 0 1 96.39,32 V86 A2,2 0 0 1 94.39,88 H85.39 A2,2 0 0 1 83.39,86 V32 A2,2 0 0 1 85.39,30 Z M86.89,37 V40 H92.89 V37 Z M86.89,78 V81 H92.89 V78 Z"
+	/>
+</svg>

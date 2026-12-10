@@ -1,5 +1,7 @@
 # corpora
 
+<img src="static/logo.svg" alt="books on a shelf, the first one leaning on its neighbor" align="right" width="192" height="192">
+
 > pinned snapshot of real-code corpora for the fuz ecosystem's language tools.
 
 This is a data repo, not a package, and it's AI-generated and may be low quality.
