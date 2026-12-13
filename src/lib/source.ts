@@ -50,9 +50,8 @@ const open_sibling = async (
 	path: string
 ): Promise<FsReadDir | null> => {
 	try {
-		const opened = await fs_paths.open_dir_path(path);
-		if (opened === null) return null;
-		const dir = opened.path === '' ? opened.dir : opened.dir.dir(opened.path);
+		const dir = await fs_paths.open_dir_path(path);
+		if (dir === null) return null;
 		// not followed: a `.git` symlink leading out of the checkout is still a checkout's
 		return (await dir.stat('.git', { follow: false })) === null ? null : dir;
 	} catch (error) {

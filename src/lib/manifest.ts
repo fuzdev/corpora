@@ -78,7 +78,7 @@ const Paths = s.message(s.array(CleanPath), 'must be an array of clean relative 
 /** Who last formatted a collection's code — lets a consumer pick a fair subset. */
 export const ShapedBy = meta(
 	s.message(
-		s.one_of(['tsv', 'prettier', 'oxfmt', 'none']),
+		s.literals(['tsv', 'prettier', 'oxfmt', 'none']),
 		'must be one of tsv, prettier, oxfmt, none'
 	),
 	{ description: "who last formatted a collection's code, for selecting a fair subset" }
@@ -91,7 +91,7 @@ export type ShapedBy = s.Infer<typeof ShapedBy>;
  * code its tools were not developed against apart from the code they were.
  */
 export const Origin = meta(
-	s.message(s.one_of(['own', 'third_party']), 'must be one of own, third_party'),
+	s.message(s.literals(['own', 'third_party']), 'must be one of own, third_party'),
 	{
 		description:
 			"who wrote a collection's code: `own` for the fuzdev and ryanatkn repos, `third_party` otherwise"
