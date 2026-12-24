@@ -140,10 +140,11 @@ export const Collection = s.object({
 			s.pipe(s.array(CleanPath), s.min_length(1)),
 			'must be a non-empty array of clean relative paths'
 		),
-		{ description: 'repo-relative directories to vendor, each keeping its upstream path' }
+		{ description: 'repo-relative directories or files to vendor, each keeping its upstream path' }
 	),
 	exclude: meta(Paths, {
-		description: "repo-relative path prefixes to leave out — the upstream's own test fixtures"
+		description:
+			"repo-relative path prefixes to leave out, such as the upstream's own test fixtures or a third-party bundle it vendors"
 	}),
 	files: s.optional(
 		meta(Paths, {
