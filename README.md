@@ -41,7 +41,7 @@ Both are named per collection in the manifest's `exclude`. Not:
 - **Anything not redistributable.** Every collection must carry a permissive license the
   materializer can verify (MIT, Apache-2.0, BSD, ISC, 0BSD, Unlicense, CC0).
 - **Verdicts.** What a formatter or parser says about these files stays in the consumer,
-  keyed on this repo's commit.
+  keyed on the `collections/` tree id.
 
 A collection can also name `files` kept verbatim outside the extension allowlist: a
 module-type or config file a runtime reads to load the source as written, such as the
@@ -84,9 +84,9 @@ Never format a collection in place. Copy it, or `git checkout -- collections` af
 2. `npm run materialize`, then review the diffstat.
 3. Commit with the per-collection commit ranges in the message. The new commit is the
    roll-up hash a reader clones; what consumers pin is the `collections/` tree id
-   (`git rev-parse HEAD:collections`), which a refresh moves and a scripts or docs commit
-   here does not — each re-pins its counts against it, so refreshes are deliberate and
-   unscheduled.
+   (`git rev-parse HEAD:collections`) or one collection's own, which a refresh moves and
+   a scripts or docs commit here does not — each re-pins its counts against it, so
+   refreshes are deliberate and unscheduled.
 
 ## License
 
