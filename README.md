@@ -11,7 +11,7 @@ tool's benchmarks, conformance gates and PGO training all name one SHA and anyon
 reproduce their numbers with one clone.
 
 First consumer: [tsv](https://github.com/fuzdev/tsv), whose corpus gates and benchmarks
-read `collections/` in place of a dozen live sibling checkouts.
+read `collections/`.
 
 ## Layout
 
