@@ -378,6 +378,16 @@
 			"origin": "third_party"
 		},
 		{
+			"name": "carbon-components-svelte",
+			"url": "https://github.com/carbon-design-system/carbon-components-svelte",
+			"commit": "f8449a9f433a1f9fffb586543bde38ee17fc0ed5",
+			"subpaths": ["src"],
+			"exclude": ["src/flags", "src/tokens"],
+			"license": {"spdx": "Apache-2.0", "file": "LICENSE"},
+			"shaped_by": "bun",
+			"origin": "third_party"
+		},
+		{
 			"name": "daisyui",
 			"url": "https://github.com/saadeghi/daisyui",
 			"commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec",

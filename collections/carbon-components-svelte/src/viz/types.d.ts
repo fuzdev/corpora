@@ -1,0 +1,23 @@
+export type { Span, SpanPart } from "./SpanWaterfall/span-geometry.js";
+export type {
+  ActivityEvent,
+  ActivityLane,
+  ActivityState,
+} from "./utils/lanes.js";
+export type { Bin } from "./utils/bin.js";
+export type { BreakdownDimension, BreakdownStep } from "./utils/breakdown.js";
+export type {
+  FunnelRow,
+  FunnelStage,
+  FunnelStageStats,
+} from "./utils/funnel.js";
+export type { ShareItem, ShareSegment } from "./utils/shares.js";
+export type { RankItem, RankRow } from "./utils/rank.js";
+export type { Threshold, ThresholdInput } from "./utils/thresholds.js";
+export type {
+  VizColor,
+  VizColorToken,
+  VizDivergingPalette,
+  VizSemanticColor,
+  VizSequentialHue,
+} from "./utils/tokens.js";

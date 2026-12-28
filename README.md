@@ -49,7 +49,7 @@ module-type or config file a runtime reads to load the source as written, such a
 attribution notice a license requires to accompany the code, such as the `NOTICE.txt` that
 credits Apache-2.0 code a library ported. Each must exist at the pinned commit.
 
-Each collection is tagged `shaped_by` (`tsv`, `prettier`, `oxfmt`, `none`): who last formatted
+Each collection is tagged `shaped_by` (`tsv`, `prettier`, `oxfmt`, `bun`, `none`): who last formatted
 it. A formatter benchmarked on code it already shaped measures its idempotent path, so
 consumers can select a fair subset.
 

@@ -1,0 +1,84 @@
+/** Set by `FluidForm`; read by form fields to opt into fluid styles. */
+export const FORM_CONTEXT_KEY: "carbon:Form";
+
+/**
+ * Set by `FormItem` and `FormGroup`; read by `FormLabel`,
+ * `FormHelperText`, and `FormRequirement` to derive ids from the item's
+ * control or the group's fieldset.
+ */
+export const FORM_ITEM_CONTEXT_KEY: "carbon:FormItem";
+
+/** Set by `Modal` and `ComposedModal`; read by overlays inside them. */
+export const HEADER_BADGE_CONTEXT_KEY: "carbon:HeaderBadge";
+export const MODAL_CONTEXT_KEY: "carbon:Modal";
+export const CONTENT_CONTEXT_KEY: "carbon:Content";
+
+/**
+ * Set by `Layer`, and by `Modal`, `ComposedModal`, and `ModalBody`, which
+ * start their own layers; read by `Layer`. Holds a readable store of the
+ * level a child `Layer` sits at.
+ */
+export const LAYER_CONTEXT_KEY: "carbon:Layer";
+
+/**
+ * Set by `LayoutDirection` to a readable store of its `dir`; read through
+ * `getLayoutDirection` by components that need the writing direction,
+ * and by portals so content they move out of the subtree keeps it.
+ */
+export const LAYOUT_DIRECTION_CONTEXT_KEY: "carbon:LayoutDirection";
+
+/**
+ * Set by `ProfileMenu` and `HeaderSwitcher`; read by `ProfileMenuItem`
+ * so items register with either parent.
+ */
+export const PROFILE_MENU_CONTEXT_KEY: "carbon:ProfileMenu";
+
+/**
+ * Set by `Form`; read by form fields and their skeletons to inherit `size`
+ * when their own `size` is unset.
+ */
+export const FORM_SIZE_CONTEXT_KEY: "carbon:FormSize";
+
+/**
+ * Set by fields that render a `decorator` slot; read by `AILabel` to size
+ * itself for the field and report its state back.
+ */
+export const AI_LABEL_HOST_CONTEXT_KEY: "carbon:AILabelHost";
+
+/**
+ * Set by `ThemeZone` to a readable store of its theme; read by portals so
+ * content they move out of the zone keeps its theme.
+ */
+export const THEME_ZONE_CONTEXT_KEY: "carbon:ThemeZone";
+
+/**
+ * Set by `ComboButton` to a readable store of its button group; read by a
+ * root `Menu`, which places itself against the group. Focus still returns
+ * to the menu's `anchor`, the trigger.
+ */
+export const MENU_PLACEMENT_CONTEXT_KEY: "carbon:MenuPlacement";
+
+/**
+ * Set by `MenuButton` and `ComboButton` to a writable store of the arrow
+ * key that opened their `Menu`, or `null`; read by a root `Menu` to focus
+ * its first or last item.
+ */
+export const MENU_OPEN_CONTEXT_KEY: "carbon:MenuOpenKey";
+
+/**
+ * Set by `setTranslateContext`; read by every component with a
+ * `translateWithId` prop, when the prop is not passed.
+ */
+export const TRANSLATE_CONTEXT_KEY: "carbon:translate";
+
+/**
+ * Set by `setIconContext`; read by every component that draws a built-in
+ * icon.
+ */
+export const ICON_CONTEXT_KEY: "carbon:icons";
+
+/**
+ * Set by `Figure` to a store with the id of its title; read by a table
+ * without a title of its own, for its name.
+ */
+export const FIGURE_CONTEXT_KEY: "carbon:Figure";

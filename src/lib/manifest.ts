@@ -78,8 +78,8 @@ const Paths = s.message(s.array(CleanPath), 'must be an array of clean relative 
 /** Who last formatted a collection's code — lets a consumer pick a fair subset. */
 export const ShapedBy = meta(
 	s.message(
-		s.literals(['tsv', 'prettier', 'oxfmt', 'none']),
-		'must be one of tsv, prettier, oxfmt, none'
+		s.literals(['tsv', 'prettier', 'oxfmt', 'bun', 'none']),
+		'must be one of tsv, prettier, oxfmt, bun, none'
 	),
 	{ description: "who last formatted a collection's code, for selecting a fair subset" }
 );

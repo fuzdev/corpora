@@ -1,0 +1,60 @@
+import type { Readable, Writable } from "svelte/store";
+
+export declare const shouldRenderHamburgerMenu: Writable<boolean>;
+export declare const isSideNavCollapsed: Writable<boolean>;
+export declare const isSideNavRail: Writable<boolean>;
+export declare const isSideNavMobile: Writable<boolean>;
+
+/** Whether a `SideNav` shows, as a rail or open. */
+export declare const isSideNavShown: Writable<boolean>;
+
+/** Whether the side nav is a rail that opens with a press. */
+export declare const isSideNavPressRail: Writable<boolean>;
+
+/** Whether the links of `HeaderNav` are too wide for the header. */
+export declare const isHeaderNavCrowded: Writable<boolean>;
+
+/**
+ * The resizable `SideNav`'s rendered width in pixels, or `undefined` when
+ * it isn't resizable.
+ */
+export declare const sideNavWidth: Writable<number | undefined>;
+
+/** Whether a `Header` is currently mounted. */
+export declare const isHeaderRendered: Writable<boolean>;
+
+/** Whether the `Header` is in focus mode. */
+export declare const shellFocusMode: Writable<boolean>;
+
+/** Whether the shell that focus mode hides shows over the page for now. */
+export declare const shellPeek: Writable<boolean>;
+
+/** The fixed `Header`'s height in pixels. */
+export declare const UI_SHELL_HEADER_HEIGHT: 48;
+
+/**
+ * The room in pixels that `Header` keeps at the top of the window: `0`
+ * without a header, in focus mode, or where it scrolls with the page.
+ */
+export declare const headerOffset: Readable<number>;
+
+/** The height in pixels of a `ShellBanner` above the `Header`. */
+export declare const shellOffset: Writable<number>;
+
+/** Where the page begins to show: below the `ShellBanner` and the `Header`. */
+export declare const shellBottom: Readable<number>;
+
+/** The most recently mounted `HamburgerMenu` trigger button. */
+export declare const hamburgerMenuRef: Writable<HTMLButtonElement | null>;
+
+/** The most recently mounted `Content`. */
+export declare const contentRef: Writable<HTMLElement | null>;
+
+/** The "More" button of a mounted `BottomNav`. */
+export declare const bottomNavMoreRef: Writable<HTMLButtonElement | null>;
+
+/**
+ * Count a mounted `Header` so `isHeaderRendered` stays `true` until the
+ * last one unmounts. Returns the callback to run on unmount.
+ */
+export declare function trackHeaderRendered(): () => void;

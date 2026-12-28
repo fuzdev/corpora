@@ -193,6 +193,12 @@
 			"bytes": 358468,
 			"digest": "sha256:f7d827ca0440d370f7634c12910f20720436c67eb37c5a9222b6ee7372a62ca3"
 		},
+		"carbon-components-svelte": {
+			"commit": "f8449a9f433a1f9fffb586543bde38ee17fc0ed5",
+			"files": 1653,
+			"bytes": 7213701,
+			"digest": "sha256:15ce29568bf40a087f54f653e8ea93698a807b8e032ec89507c4d2a0902f9147"
+		},
 		"daisyui": {
 			"commit": "bf3bac3a397b543e55641ecb2d60a2ed961f09ec",
 			"files": 73,
