@@ -10,7 +10,7 @@
     "#lib/*": "./src/lib/*"
   },
   "engines": {
-    "node": ">=24.14"
+    "node": ">=26.15"
   },
   "scripts": {
     "materialize": "gro task src/lib/materialize.task.ts",
